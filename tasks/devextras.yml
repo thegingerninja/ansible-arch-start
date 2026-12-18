@@ -2,3 +2,8 @@
   community.general.pacman:
     name: [appmenu-gtk-module, libappindicator, xdotool, sqlcipher]
     state: present
+
+- name: Nordic Chip Dev for VeloCityLight
+  community.general.pacman:
+    name: [arm-none-eabi-newlib]
+    state: present
